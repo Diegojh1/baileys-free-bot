@@ -1,0 +1,42 @@
+{
+  "name": "baileys-free-bot",
+  "version": "0.1.0",
+  "description": "Bot de WhatsApp gratuito y auto-hospedado usando Baileys. Alternativa de código abierto a Green API / Twilio / 360dialog.",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "start": "tsx src/index.ts",
+    "build": "tsc",
+    "serve": "node dist/index.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.18",
+    "dotenv": "^16.4.7",
+    "pino": "^9.5.0",
+    "qrcode-terminal": "^0.12.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/qrcode-terminal": "^0.12.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "whatsapp",
+    "baileys",
+    "bot",
+    "chatbot",
+    "openai",
+    "anthropic",
+    "gemini",
+    "whatsapp-api",
+    "green-api-alternative",
+    "self-hosted"
+  ],
+  "author": "Diego Hernandez Caraballo <diegohernandezdjh4@gmail.com>",
+  "license": "MIT"
+}

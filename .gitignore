@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.env
+.env.local
+*.log
+
+# Sesión de WhatsApp (contiene credenciales del dispositivo emparejado)
+auth/
+sessions/
+
+# SO / editores
+.DS_Store
+.vscode/
+.idea/

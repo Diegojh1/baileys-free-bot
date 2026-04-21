@@ -1,0 +1,11 @@
+services:
+  bot:
+    build: .
+    image: baileys-free-bot:latest
+    container_name: baileys-free-bot
+    restart: unless-stopped
+    env_file: .env
+    volumes:
+      - ./auth:/app/auth
+    stdin_open: true
+    tty: true
